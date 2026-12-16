@@ -47,6 +47,18 @@ is no bundled converter, public converter CLI, MCP server, upload service, hook,
 API key or install script. The private website repository and its history are
 not part of this distribution.
 
+## Optional preview inspection
+
+Version 0.2.2 can use a read-only WebMCP page tool when both the desktop host
+and the website expose it. Status checks return no document text or filename.
+Explicit result reads use a fresh preview token and bounded chunks, so changing
+the selected file or editing it cannot silently mix results. Other environments
+continue through the visible browser controls. The tool does not select files,
+convert, edit, download, or read other queued files or saved tasks.
+
+This optional integration does not establish a public-directory listing,
+universal host compatibility, extraction accuracy, or a successful saved file.
+
 ## Check the result
 
 Keep your original document. Review important headings, table columns, numbers
