@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "docuprune",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "description": "Convert chosen documents through the DocuPrune website, review the results, and save Markdown or batch archives locally.",
   "author": {
     "name": "DocuPrune",
@@ -23,6 +23,7 @@
         "websiteURL": "https://docuprune.com/plugins/docuprune",
         "supportURL": "https://docuprune.com/plugins/docuprune/support",
         "privacyPolicyURL": "https://docuprune.com/plugins/docuprune/privacy",
+        "termsOfServiceURL": "https://docuprune.com/plugins/docuprune/terms",
         "defaultPrompt": [
           "Use DocuPrune to convert my chosen document and save Markdown locally.",
           "Try a DocuPrune sample and verify its downloaded result.",
@@ -33,7 +34,7 @@
         "logo": "./assets/logo.png"
       },
       "publication": {
-        "release_notes": "Desktop browser workflow for chosen documents and public samples, with explicit result and download verification. No MCP server, hooks or bundled conversion engine.",
+        "release_notes": "Adds optional read-only WebMCP current-preview inspection with bounded text, fresh selection tokens and an ordinary browser-control fallback. Saved downloads and extraction quality still require verification. No MCP server, hooks or bundled conversion engine.",
         "translations": {
           "ar": {
             "subtitle": "حوّل ملفاتك إلى نص منسّق",
