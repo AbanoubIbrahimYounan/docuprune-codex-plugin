@@ -4,8 +4,24 @@ Convert chosen documents through [DocuPrune](https://docuprune.com), review thei
 actual results, and save Markdown or batch ZIP files from a compatible desktop
 browser session.
 
-This is the direct DocuPrune plugin distribution. It is **not a listing or
-approval in OpenAI's public plugin directory**.
+**[Find the desktop plugin](https://docuprune.com/plugins/docuprune?via=github)** |
+**[Try the browser converter](https://docuprune.com/?via=github)**
+
+## Try a public sample without installing anything
+
+Choose **Try a sample**, select the example and choose **Convert locally**.
+Compare the preview with the expected result before using your own documents.
+
+| Task | What to check |
+| --- | --- |
+| [Turn a CSV into a GitHub table](https://docuprune.com/csv-to-github-table?via=github) | The quoted comma stays in the task. The Support owner stays blank. |
+| [Move a Word brief into Obsidian](https://docuprune.com/word-to-obsidian?via=github) | The Scope heading has three bullets. |
+| [Combine documents](https://docuprune.com/combine-and-review-markdown?via=github) | Review the order of the sources before copying. |
+
+Choosing between a browser and a script? Compare the same input with
+[Pandoc](https://docuprune.com/docuprune-vs-pandoc?via=github) or
+[MarkItDown](https://docuprune.com/docuprune-vs-markitdown?via=github).
+These guides include sample downloads and commands you can run yourself.
 
 ## Install
 
